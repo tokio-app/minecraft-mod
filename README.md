@@ -1,5 +1,8 @@
 # Tokio for Minecraft
 
+> [!NOTE]
+> This mod now lives in [tokio-app/game-mods](https://github.com/tokio-app/game-mods/tree/main/minecraft), with its history. New versions come out there; the releases up to 0.2.3 stay here.
+
 A Fabric mod for Minecraft: Java Edition 26.3 that connects your world to [Tokio](https://tokio.ialfaro.com), so your TikTok LIVE can spawn mobs, give you items and run commands while you play. Tokio's **Games** page decides what each gift, follow or chat message does.
 
 It works in single-player worlds, and in LAN worlds you host. Cheats aren't needed.
